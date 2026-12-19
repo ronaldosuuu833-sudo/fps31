@@ -17,4 +17,3 @@ jobs:
         with:
           name: fps31-apk
           path: app/build/outputs/apk/debug/app-debug.apk
-Doğrulama: Satırların başındaki boşluklar bozulmamış olmalıdır.
